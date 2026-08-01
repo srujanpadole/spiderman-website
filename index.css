@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("images/marvels-spider-man-3840x2160-11990.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+   
+
+}
+
+p{
+    color: white;
+    margin-top: 20px;
+    margin-left: 40px;
+    animation: float 3s infinite;
+    font-size: larger;
+    
+}
+
+@keyframes float {
+    from{
+        transform: translateY(10px);
+    }
+    to{
+        transform: translatey(20px);
+    }
+}
+
+
+@media only screen and (max-width: 600px) {
+    body{
+        background-image: url("images/images.jpg");
+    }
+    
+}
